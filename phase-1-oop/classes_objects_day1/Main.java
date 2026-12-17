@@ -1,7 +1,7 @@
 class BankAccount{
-    String accountNumber;
-    String accountHolderName;
-    double balance;
+    private String accountNumber;
+    private String accountHolderName;
+    private double balance;
 
     BankAccount(String accountNumber, String accountHolderName, double balance){
 
@@ -20,6 +20,19 @@ class BankAccount{
 
     BankAccount(){
         this("00000", "John Doe", 0.0);
+    }
+
+    public double getBalance(){
+        return this.balance;
+    }
+
+    public String getAccountNumber(){
+        return this.accountNumber;
+    }
+
+
+    public String getAccountHolderName(){
+        return this.accountHolderName;
     }
 
     public void deposit(double amount){
