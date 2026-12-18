@@ -1,3 +1,5 @@
+package day2;
+
 class BankAccount {
     private String accountNumber;
     private String accountHolderName;
